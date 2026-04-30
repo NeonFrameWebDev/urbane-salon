@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urbane Salon &amp; Day Spa &middot; Omaha's Old Market</title>
+<meta name="description" content="Urbane Salon and Day Spa is an Aveda Concept Salon and destination spa at 1007 Farnam St in Omaha's historic Old Market. Hair, massage, float tank, facials, nails. 4.9 stars across 1,053 reviews.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://neonframewebdev.github.io/urbane-salon/">
+<meta property="og:title" content="Urbane Salon &amp; Day Spa &middot; Omaha's Old Market">
+<meta property="og:description" content="Polished. Refined. An Aveda Concept Salon and destination spa in Omaha's historic Old Market. 4.9 stars across 1,053 reviews.">
+<meta property="og:image" content="https://neonframewebdev.github.io/urbane-salon/assets/interior_2.jpg">
+
+<!-- Favicon: use the logo -->
+<link rel="icon" type="image/png" href="assets/logo.png">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/logo.png" alt="" class="loader__logo">
+</div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__brand" aria-label="Urbane Salon home">
+      <img src="assets/logo.png" alt="Urbane Salon &amp; Day Spa" class="nav__logo">
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#spa">Spa</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="#visit" class="nav__cta">Book Now</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <h1 class="hero__headline">Polished.<br>Refined.</h1>
+    <p class="hero__sub">Omaha's Historic Old Market.</p>
+    <p class="hero__lede">Omaha's full-service Aveda salon and destination spa, open since 2008. 4.9 stars across 1,053 reviews.</p>
+    <div class="hero__cta-wrap">
+      <a href="tel:+14029342909" class="btn btn--hero-primary">Call to Book: (402) 934-2909</a>
+      <a href="#services" class="btn btn--hero-ghost">See Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CREDENTIALS BAR ===================== -->
+<div class="creds" aria-label="Credentials">
+  <div class="creds__inner">
+    <div class="creds__item">4.9 Stars</div>
+    <div class="creds__divider" aria-hidden="true"></div>
+    <div class="creds__item">1,053 Reviews</div>
+    <div class="creds__divider" aria-hidden="true"></div>
+    <div class="creds__item">Omaha's Choice Awards 2018</div>
+  </div>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="about rise" id="about">
+  <div class="about__inner">
+    <div class="about__copy">
+      <p class="eyebrow">Est. 2008. Old Market, Omaha.</p>
+      <h2 class="about__headline">A salon and spa built for this neighborhood.</h2>
+      <p>Urbane opened in 2008 in Omaha's historic Old Market, and nothing about it has been accidental since. Nate Freeman built a space where the craft of hair and the quiet of a real spa share the same address: pressed-tin ceilings, handmade tile, chandeliers, and a salon floor that earns the word "destination."</p>
+      <p>We are an Aveda Concept Salon and an L'ANZA Healing Color Center. We do hair. We do spa. We do both at a level that keeps clients coming back for years.</p>
+      <p class="about__kicker">Small business. Big heart.</p>
+    </div>
+    <div class="about__photo">
+      <img src="assets/interior_3.jpg" alt="Urbane Salon waiting area with Aveda retail wall, fresh tulips, leather chairs, and wine glasses" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SALON SERVICES ===================== -->
+<section class="services" id="services">
+  <div class="services__inner">
+    <p class="eyebrow">The Salon</p>
+    <h2 class="services__headline">Hair, crafted with intention.</h2>
+    <div class="services__grid">
+
+      <article class="card rise">
+        <h3 class="card__name">Women's Cut</h3>
+        <p class="card__desc">Every cut starts with a real conversation about what you want. Bridal styling available.</p>
+        <p class="card__price">from $45</p>
+      </article>
+
+      <article class="card rise">
+        <h3 class="card__name">Men's Cut &amp; Shave</h3>
+        <p class="card__desc">Men's cuts and beard detail. Precision, without fuss.</p>
+        <p class="card__price">from $25</p>
+      </article>
+
+      <article class="card rise">
+        <h3 class="card__name">Color &amp; Highlights</h3>
+        <p class="card__desc">Single process, full highlights. Aveda Full Spectrum Customized Color: custom hair color without compromise.</p>
+        <p class="card__price">from $75</p>
+      </article>
+
+      <article class="card rise">
+        <h3 class="card__name">Balayage &amp; Color Melt</h3>
+        <p class="card__desc">Balayage, color melting, and ombre. Consultation required.</p>
+        <p class="card__price">Consultation</p>
+      </article>
+
+      <article class="card rise">
+        <h3 class="card__name">Extensions</h3>
+        <p class="card__desc">Hand-tied and tape-in extensions. Placement, maintenance, and removal.</p>
+        <p class="card__price">from $60/hr</p>
+      </article>
+
+      <article class="card rise">
+        <h3 class="card__name">Smoothing Treatments</h3>
+        <p class="card__desc">Brazilian Renewal smoothing treatment. Botanical Repair and glossing add-ons also available.</p>
+        <p class="card__price">from $250</p>
+      </article>
+
+    </div>
+    <div class="services__cta">
+      <a href="#visit" class="btn btn--ghost-dark">See All Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SPA SERVICES ===================== -->
+<section class="spa" id="spa">
+  <div class="spa__inner">
+    <p class="eyebrow">The Spa</p>
+    <h2 class="spa__headline">Restoration, without compromise.</h2>
+
+    <div class="spa__layout">
+      <div class="spa__grid">
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Massage</h3>
+          <p class="card__desc">60-minute and 90-minute sessions. Maternity massage available. Our team listens before they work.</p>
+          <p class="card__price">60 or 90 min</p>
+        </article>
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Couples Massage</h3>
+          <p class="card__desc">90-minute couples massage. Book a weekend, a celebration, or just a Tuesday that deserves better.</p>
+          <p class="card__price">By appointment</p>
+        </article>
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Float Tank</h3>
+          <p class="card__desc">One of the few float experiences in Omaha. Sensory-reduced, zero gravity, entirely your own. Worth booking in advance.</p>
+          <p class="card__price">Inquiry</p>
+        </article>
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Facial &amp; Skin Treatments</h3>
+          <p class="card__desc">Facials, waxing, and targeted skin treatments for every complexion.</p>
+          <p class="card__price">from $65</p>
+        </article>
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Body Wraps &amp; Back Treatments</h3>
+          <p class="card__desc">Full body wraps and back treatments. Ask about what's right for you.</p>
+          <p class="card__price">By appointment</p>
+        </article>
+
+        <article class="card card--spa rise">
+          <h3 class="card__name">Nails</h3>
+          <p class="card__desc">Manicures, pedicures, gel nails, nail enhancements.</p>
+          <p class="card__price">Mani, Pedi, Gel</p>
+        </article>
+
+      </div>
+
+      <div class="spa__accent rise" aria-hidden="true">
+        <img src="assets/product_1.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+
+    <div class="spa__packages rise">
+      <p class="spa__packages-text">Packages available for couples and full-day visits. Call us to build one that fits.</p>
+    </div>
+
+    <div class="spa__cta">
+      <a href="#visit" class="btn btn--ghost-dark">Explore Spa Packages</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="gallery" id="gallery" aria-label="Gallery">
+  <div class="gallery__grid">
+    <div class="gallery__item gallery__item--tall rise" data-src="assets/service_1.jpg">
+      <img src="assets/service_1.jpg" alt="Platinum to warm-blonde balayage waves, full length" loading="lazy">
+    </div>
+    <div class="gallery__item gallery__item--square rise" data-src="assets/interior_1.jpg">
+      <img src="assets/interior_1.jpg" alt="Shampoo station with handmade tile backsplash and copper fixtures" loading="lazy">
+    </div>
+    <div class="gallery__item gallery__item--square rise" data-src="assets/interior_4.jpg">
+      <img src="assets/interior_4.jpg" alt="Front desk with L'ANZA gift sets and holiday wreath" loading="lazy">
+    </div>
+    <div class="gallery__item gallery__item--tall rise" data-src="assets/service_2.jpg">
+      <img src="assets/service_2.jpg" alt="Blonde waves from behind with rustic tile and copper cabinet boxes visible" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox overlay -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox" hidden>
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+  <img class="lightbox__img" id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ===================== REVIEWS ===================== -->
+<section class="reviews rise" id="reviews">
+  <div class="reviews__inner">
+    <p class="eyebrow">What People Say</p>
+    <h2 class="reviews__headline sr-only">Customer Reviews</h2>
+
+    <div class="reviews__grid">
+
+      <article class="review rise">
+        <div class="review__stars" aria-label="5 stars">
+          <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <blockquote class="review__quote">
+          <p>"This wasn't just a massage. It was healing. Jeanette took time to really listen and worked intuitively."</p>
+        </blockquote>
+        <cite class="review__attr">Verified Review</cite>
+      </article>
+
+      <article class="review rise">
+        <div class="review__stars" aria-label="5 stars">
+          <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <blockquote class="review__quote">
+          <p>"I got the absolutely best haircut that I've ever had."</p>
+        </blockquote>
+        <cite class="review__attr">Verified Review</cite>
+      </article>
+
+      <article class="review rise">
+        <div class="review__stars" aria-label="5 stars">
+          <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <blockquote class="review__quote">
+          <p>"90 minute couples massage is the best. Staff is up on new color treatments and styles."</p>
+        </blockquote>
+        <cite class="review__attr">via TripAdvisor</cite>
+      </article>
+
+    </div>
+
+    <p class="reviews__summary">
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJiQu6aKWPk4cRgxZUKXLszac" target="_blank" rel="noopener" class="reviews__link">4.9 stars across 1,053 Google reviews</a>
+    </p>
+    <p class="reviews__kicker">We let the work speak.</p>
+
+  </div>
+</section>
+
+<!-- ===================== AWARDS ===================== -->
+<section class="awards rise" id="awards">
+  <div class="awards__inner">
+    <p class="eyebrow">Recognition</p>
+    <p class="awards__text">2018 Omaha's Choice Awards: Day Spa, Hair Salon, and Men's Haircut and Shave. Three categories in the same year.</p>
+  </div>
+</section>
+
+<!-- ===================== VISIT ===================== -->
+<section class="visit" id="visit">
+  <div class="visit__inner">
+    <div class="visit__copy rise">
+      <p class="eyebrow">Come In.</p>
+      <h2 class="visit__headline">Find Us in Old Market.</h2>
+      <p class="visit__desc">Urbane Salon and Day Spa is at 1007 Farnam St #1 in Omaha's historic Old Market, on The Mall. If you are planning a trip to Omaha, we are easy to reach from downtown hotels.</p>
+
+      <dl class="visit__hours">
+        <div class="visit__hours-row">
+          <dt>Mon &ndash; Thu</dt>
+          <dd>10am &ndash; 7pm</dd>
+        </div>
+        <div class="visit__hours-row">
+          <dt>Fri &ndash; Sat</dt>
+          <dd>9am &ndash; 5pm</dd>
+        </div>
+        <div class="visit__hours-row">
+          <dt>Sunday</dt>
+          <dd>Closed</dd>
+        </div>
+      </dl>
+      <p class="visit__hours-note">(Please confirm current hours)</p>
+
+      <address class="visit__address">
+        1007 Farnam St #1, Omaha, NE 68102<br>
+        <em>on The Mall, Omaha's historic Old Market</em>
+      </address>
+
+      <div class="visit__contact">
+        <a href="tel:+14029342909" class="btn btn--primary">Book Your Appointment</a>
+        <a href="tel:+14029342909" class="btn btn--ghost-dark visit__call-btn">Or Call to Book: (402) 934-2909</a>
+      </div>
+
+      <p class="visit__payment">We accept cards, Apple Pay, and Google Pay.</p>
+    </div>
+
+    <div class="visit__map rise">
+      <iframe
+        title="Urbane Salon and Day Spa location map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d-95.9296!3d41.2566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87938fa568ba0b89%3A0xac73ec726d5416!2sUrbane%20Salon%20%26%20Day%20Spa!5e0!3m2!1sen!2sus!4v1"
+        width="100%"
+        height="360"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer__rule" aria-hidden="true"></div>
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="#hero" aria-label="Urbane Salon home">
+        <img src="assets/logo.png" alt="Urbane Salon &amp; Day Spa" class="footer__logo">
+      </a>
+      <p class="footer__tagline">Polished. Refined.</p>
+    </div>
+
+    <div class="footer__meta">
+      <p class="footer__cobrand">Aveda Concept Salon | L'ANZA Healing Color Center</p>
+      <p class="footer__hours">Mon-Thu 10-7 / Fri-Sat 9-5 / Sun closed</p>
+      <p class="footer__contact">
+        <a href="tel:+14029342909">(402) 934-2909</a> &middot;
+        <a href="mailto:nate@urbanesalonanddayspa.com">nate@urbanesalonanddayspa.com</a>
+      </p>
+      <p class="footer__address">Urbane Salon and Day Spa. 1007 Farnam St #1, Omaha, NE 68102.</p>
+    </div>
+
+    <div class="footer__social">
+      <a href="https://www.facebook.com/Urbanesalonanddayspa/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/urbanesalonanddayspa/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+
+    <div class="footer__legal">
+      <p>&copy; 2026 Urbane Salon &amp; Day Spa. All rights reserved.</p>
+      <p class="footer__credit">Site by <a href="https://neonframewebdesign.com" target="_blank" rel="noopener">NeonFrame Web Design</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+  <a href="tel:+14029342909" class="sticky-cta__btn">Book Your Appointment</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
